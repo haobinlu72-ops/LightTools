@@ -1,0 +1,9 @@
+/便签/settings.json
+/便签/笔记/
+/便签/**/*.txt
+!/便签/使用说明.txt
+/截图工具/LightShot/config.json
+/截图工具/LightShot/Workspaces/
+/截图工具/LightShot/Backup/
+*.exe
+__pycache__/
