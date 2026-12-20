@@ -1,0 +1,8 @@
+<!doctype html><html lang="zh"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; object-src 'none'; frame-src 'none'">
+<title>随手记</title><link rel="stylesheet" href="style.css">
+<header><button id="pin">置顶</button><button id="new">新建</button><button id="open">打开</button><i></i><button id="symbols">Ω</button><button id="options">设置</button><button id="fold">折叠</button></header>
+<nav><button id="files">笔记 ▾</button><button id="outline" title="Ctrl+Shift+O">目录</button><button id="mark" title="Ctrl+H">标记</button><button id="list" title="Ctrl+Shift+H">标记表</button><small id="status">载入中</small></nav>
+<div id="find" hidden><input placeholder="查找当前笔记"><output></output><button title="上一处">↑</button><button title="下一处">↓</button><button title="关闭">×</button></div>
+<button id="warning" hidden style="white-space:normal;background:#fff1cf;font-size:12px">标记文件异常，已保护原文件。标记和折叠暂不保存。 ×</button><section><div id="toc" hidden><div class="tools"><button title="固定目录">固定</button><button title="全部展开">展</button><button title="全部折叠">收</button><button title="关闭">×</button></div><div id="tree"></div><div id="grip"></div></div><main></main></section>
+<dialog><div></div><textarea rows="3" placeholder="注释（可空）"></textarea><footer><button>取消</button><button class="on">保存</button></footer></dialog><aside hidden></aside><script src="app.js"></script></html>

@@ -7,3 +7,14 @@
 /截图工具/LightShot/Backup/
 *.exe
 __pycache__/
+
+/便签/**/preferences-v3.json
+/便签/**/settings.json
+/便签/**/备份/
+/便签/**/笔记/
+/便签/**/*.suinote.json
+/便签/**/node_modules/
+/便签/**/*.lnk
+!/便签/v3.2/SuiNote.exe
+!/便签/v3.2/资料/WebView2-License.txt
+!/便签/v3.2/资料/ThirdPartyNotices.txt
